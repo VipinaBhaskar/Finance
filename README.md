@@ -1,1 +1,1 @@
-# FInance
+# Finance
